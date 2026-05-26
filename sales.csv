@@ -1,0 +1,16 @@
+product,category,region,sales,units,profit
+Laptop Pro,Electronics,North,120000,60,30000
+Wireless Mouse,Electronics,South,15000,300,5000
+Office Chair,Furniture,North,45000,90,12000
+Standing Desk,Furniture,East,80000,80,20000
+Notebook,Stationery,South,3000,600,900
+Pen Set,Stationery,West,1500,750,450
+Monitor 4K,Electronics,East,95000,95,28000
+Keyboard,Electronics,West,22000,220,7000
+Bookshelf,Furniture,South,30000,60,8000
+Whiteboard,Stationery,North,12000,120,3600
+USB Hub,Electronics,North,8000,200,2400
+Desk Lamp,Furniture,West,9000,180,2700
+Webcam,Electronics,South,18000,180,5400
+Filing Cabinet,Furniture,East,25000,50,7000
+Sticky Notes,Stationery,West,2000,1000,600
